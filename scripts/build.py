@@ -62,7 +62,7 @@ def build_holidays(csv_path: pathlib.Path):
     items.sort(key=lambda h: (h["date"], h["name_ms"]))
     return year, {
         "year": year,
-        "source": "Jadual Hari Kelepasan Am Persekutuan dan Negeri, Bahagian Kabinet JPM (https://www.kabinet.gov.my/hari-kelepasan-am/)",
+        "source": "Hari Kelepasan Am Persekutuan dan Negeri, Warta Kerajaan Persekutuan, Jabatan Peguam Negara (https://lom.agc.gov.my)",
         "holidays": items,
     }
 
@@ -88,7 +88,7 @@ def build_school(csv_path: pathlib.Path):
     breaks.sort(key=lambda b: (b["group"], b["start"]))
     return year, {
         "year": year,
-        "source": "Kalendar Akademik, Kementerian Pendidikan Malaysia (https://www.moe.gov.my/kalendar-akademik)",
+        "source": "Kalendar Akademik, Kementerian Pendidikan Malaysia (https://www.moe.gov.my)",
         "session": session,
         "breaks": breaks,
     }

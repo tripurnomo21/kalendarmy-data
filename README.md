@@ -5,7 +5,7 @@ Repo ini menjadi "backend" aplikasi. GitHub Pages menerbitkan folder `public/` d
 `https://cdn.jsdelivr.net/gh/tripurnomo21/kalendarmy-data@main/public`.
 
 > Kalendar MY ialah aplikasi bebas dan tidak berkaitan dengan Kerajaan Malaysia.
-> Rujuk sumber rasmi: kabinet.gov.my (cuti umum), moe.gov.my (cuti sekolah), e-solat.gov.my (waktu solat), anm.gov.my (gaji).
+> Rujuk sumber rasmi: Warta Kerajaan, lom.agc.gov.my (cuti umum & cuti negeri), moe.gov.my (cuti sekolah).
 
 ## Struktur
 

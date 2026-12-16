@@ -1,0 +1,80 @@
+{
+ "year": 2026,
+ "source": "Kalendar Akademik, Kementerian Pendidikan Malaysia (https://www.moe.gov.my)",
+ "session": {
+  "A": {
+   "start": "2026-01-11",
+   "end": "2026-12-03"
+  },
+  "B": {
+   "start": "2026-01-12",
+   "end": "2026-12-04"
+  }
+ },
+ "breaks": [
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 1",
+   "name_en": "Term 1 Break",
+   "start": "2026-03-20",
+   "end": "2026-03-28"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Pertengahan Tahun",
+   "name_en": "Mid-Year Break",
+   "start": "2026-05-22",
+   "end": "2026-06-06"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 2",
+   "name_en": "Term 2 Break",
+   "start": "2026-08-28",
+   "end": "2026-09-05"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Akhir Persekolahan",
+   "name_en": "Year-End Break",
+   "start": "2026-12-04",
+   "end": "2026-12-31"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 1",
+   "name_en": "Term 1 Break",
+   "start": "2026-03-21",
+   "end": "2026-03-29"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Pertengahan Tahun",
+   "name_en": "Mid-Year Break",
+   "start": "2026-05-23",
+   "end": "2026-06-07"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 2",
+   "name_en": "Term 2 Break",
+   "start": "2026-08-29",
+   "end": "2026-09-06"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Akhir Persekolahan",
+   "name_en": "Year-End Break",
+   "start": "2026-12-05",
+   "end": "2026-12-31"
+  }
+ ]
+}
