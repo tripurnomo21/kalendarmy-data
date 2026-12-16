@@ -1,0 +1,80 @@
+{
+ "year": 2027,
+ "source": "Kalendar Akademik, Kementerian Pendidikan Malaysia (https://www.moe.gov.my/kalendar-akademik)",
+ "session": {
+  "A": {
+   "start": "2027-01-04",
+   "end": "2027-12-02"
+  },
+  "B": {
+   "start": "2027-01-04",
+   "end": "2027-12-03"
+  }
+ },
+ "breaks": [
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 1",
+   "name_en": "Term 1 Break",
+   "start": "2027-03-05",
+   "end": "2027-03-13"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Pertengahan Tahun",
+   "name_en": "Mid-Year Break",
+   "start": "2027-05-21",
+   "end": "2027-06-05"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 2",
+   "name_en": "Term 2 Break",
+   "start": "2027-08-27",
+   "end": "2027-09-04"
+  },
+  {
+   "group": "A",
+   "kind": "term",
+   "name_ms": "Cuti Akhir Persekolahan",
+   "name_en": "Year-End Break",
+   "start": "2027-12-03",
+   "end": "2027-12-31"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 1",
+   "name_en": "Term 1 Break",
+   "start": "2027-03-06",
+   "end": "2027-03-14"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Pertengahan Tahun",
+   "name_en": "Mid-Year Break",
+   "start": "2027-05-22",
+   "end": "2027-06-06"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Penggal 2",
+   "name_en": "Term 2 Break",
+   "start": "2027-08-28",
+   "end": "2027-09-05"
+  },
+  {
+   "group": "B",
+   "kind": "term",
+   "name_ms": "Cuti Akhir Persekolahan",
+   "name_en": "Year-End Break",
+   "start": "2027-12-04",
+   "end": "2027-12-31"
+  }
+ ]
+}

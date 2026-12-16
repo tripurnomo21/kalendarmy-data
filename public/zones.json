@@ -1,0 +1,424 @@
+{
+ "zones": [
+  {
+   "code": "JHR01",
+   "state": "JHR",
+   "name": "Pulau Aur dan Pulau Pemanggil",
+   "lat": 2.45,
+   "lng": 104.52
+  },
+  {
+   "code": "JHR02",
+   "state": "JHR",
+   "name": "Johor Bahru, Kota Tinggi, Mersing, Kulai",
+   "lat": 1.49,
+   "lng": 103.74
+  },
+  {
+   "code": "JHR03",
+   "state": "JHR",
+   "name": "Kluang, Pontian",
+   "lat": 2.03,
+   "lng": 103.32
+  },
+  {
+   "code": "JHR04",
+   "state": "JHR",
+   "name": "Batu Pahat, Muar, Segamat, Gemas Johor, Tangkak",
+   "lat": 1.85,
+   "lng": 102.93
+  },
+  {
+   "code": "KDH01",
+   "state": "KDH",
+   "name": "Kota Setar, Kubang Pasu, Pokok Sena",
+   "lat": 6.12,
+   "lng": 100.37
+  },
+  {
+   "code": "KDH02",
+   "state": "KDH",
+   "name": "Kuala Muda, Yan, Pendang",
+   "lat": 5.65,
+   "lng": 100.49
+  },
+  {
+   "code": "KDH03",
+   "state": "KDH",
+   "name": "Padang Terap, Sik",
+   "lat": 6.25,
+   "lng": 100.61
+  },
+  {
+   "code": "KDH04",
+   "state": "KDH",
+   "name": "Baling",
+   "lat": 5.68,
+   "lng": 100.92
+  },
+  {
+   "code": "KDH05",
+   "state": "KDH",
+   "name": "Bandar Baharu, Kulim",
+   "lat": 5.37,
+   "lng": 100.56
+  },
+  {
+   "code": "KDH06",
+   "state": "KDH",
+   "name": "Langkawi",
+   "lat": 6.35,
+   "lng": 99.8
+  },
+  {
+   "code": "KDH07",
+   "state": "KDH",
+   "name": "Puncak Gunung Jerai",
+   "lat": 5.79,
+   "lng": 100.43
+  },
+  {
+   "code": "KTN01",
+   "state": "KTN",
+   "name": "Bachok, Kota Bharu, Machang, Pasir Mas, Pasir Puteh, Tanah Merah, Tumpat, Kuala Krai, Mukim Chiku",
+   "lat": 6.13,
+   "lng": 102.24
+  },
+  {
+   "code": "KTN02",
+   "state": "KTN",
+   "name": "Gua Musang (Galas dan Bertam), Jeli, Lojing",
+   "lat": 4.88,
+   "lng": 101.97
+  },
+  {
+   "code": "MLK01",
+   "state": "MLK",
+   "name": "Seluruh Negeri Melaka",
+   "lat": 2.19,
+   "lng": 102.25
+  },
+  {
+   "code": "NGS01",
+   "state": "NSN",
+   "name": "Tampin, Jempol",
+   "lat": 2.47,
+   "lng": 102.23
+  },
+  {
+   "code": "NGS02",
+   "state": "NSN",
+   "name": "Jelebu, Kuala Pilah, Rembau",
+   "lat": 2.74,
+   "lng": 102.25
+  },
+  {
+   "code": "NGS03",
+   "state": "NSN",
+   "name": "Port Dickson, Seremban",
+   "lat": 2.73,
+   "lng": 101.94
+  },
+  {
+   "code": "PHG01",
+   "state": "PHG",
+   "name": "Pulau Tioman",
+   "lat": 2.79,
+   "lng": 104.17
+  },
+  {
+   "code": "PHG02",
+   "state": "PHG",
+   "name": "Kuantan, Pekan, Muadzam Shah",
+   "lat": 3.81,
+   "lng": 103.33
+  },
+  {
+   "code": "PHG03",
+   "state": "PHG",
+   "name": "Jerantut, Temerloh, Maran, Bera, Chenor, Jengka",
+   "lat": 3.45,
+   "lng": 102.42
+  },
+  {
+   "code": "PHG04",
+   "state": "PHG",
+   "name": "Bentong, Lipis, Raub",
+   "lat": 3.79,
+   "lng": 101.86
+  },
+  {
+   "code": "PHG05",
+   "state": "PHG",
+   "name": "Genting Sempah, Janda Baik, Bukit Tinggi",
+   "lat": 3.36,
+   "lng": 101.79
+  },
+  {
+   "code": "PHG06",
+   "state": "PHG",
+   "name": "Cameron Highlands, Genting Highlands, Bukit Fraser",
+   "lat": 4.47,
+   "lng": 101.38
+  },
+  {
+   "code": "PHG07",
+   "state": "PHG",
+   "name": "Rompin (Mukim Rompin, Endau, Pontian)",
+   "lat": 2.8,
+   "lng": 103.49
+  },
+  {
+   "code": "PRK01",
+   "state": "PRK",
+   "name": "Tapah, Slim River, Tanjung Malim",
+   "lat": 4.2,
+   "lng": 101.26
+  },
+  {
+   "code": "PRK02",
+   "state": "PRK",
+   "name": "Kuala Kangsar, Sg. Siput, Ipoh, Batu Gajah, Kampar",
+   "lat": 4.6,
+   "lng": 101.08
+  },
+  {
+   "code": "PRK03",
+   "state": "PRK",
+   "name": "Lenggong, Pengkalan Hulu, Grik",
+   "lat": 5.43,
+   "lng": 101.13
+  },
+  {
+   "code": "PRK04",
+   "state": "PRK",
+   "name": "Temengor, Belum",
+   "lat": 5.4,
+   "lng": 101.3
+  },
+  {
+   "code": "PRK05",
+   "state": "PRK",
+   "name": "Kg Gajah, Teluk Intan, Bagan Datuk, Seri Iskandar, Beruas, Parit, Lumut, Sitiawan, Pulau Pangkor",
+   "lat": 4.02,
+   "lng": 101.02
+  },
+  {
+   "code": "PRK06",
+   "state": "PRK",
+   "name": "Selama, Taiping, Bagan Serai, Parit Buntar",
+   "lat": 4.85,
+   "lng": 100.74
+  },
+  {
+   "code": "PRK07",
+   "state": "PRK",
+   "name": "Bukit Larut",
+   "lat": 4.86,
+   "lng": 100.79
+  },
+  {
+   "code": "PLS01",
+   "state": "PLS",
+   "name": "Seluruh Negeri Perlis",
+   "lat": 6.44,
+   "lng": 100.2
+  },
+  {
+   "code": "PNG01",
+   "state": "PNG",
+   "name": "Seluruh Negeri Pulau Pinang",
+   "lat": 5.41,
+   "lng": 100.33
+  },
+  {
+   "code": "SBH01",
+   "state": "SBH",
+   "name": "Sandakan (Timur), Bukit Garam, Semawang, Temanggong, Tambisan, Sukau",
+   "lat": 5.84,
+   "lng": 118.12
+  },
+  {
+   "code": "SBH02",
+   "state": "SBH",
+   "name": "Beluran, Telupid, Pinangah, Terusan, Kuamut, Sandakan (Barat)",
+   "lat": 5.89,
+   "lng": 117.56
+  },
+  {
+   "code": "SBH03",
+   "state": "SBH",
+   "name": "Lahad Datu, Silabukan, Kunak, Sahabat, Semporna, Tungku, Tawau (Timur)",
+   "lat": 5.03,
+   "lng": 118.33
+  },
+  {
+   "code": "SBH04",
+   "state": "SBH",
+   "name": "Bandar Tawau, Balong, Merotai, Kalabakan, Tawau (Barat)",
+   "lat": 4.24,
+   "lng": 117.89
+  },
+  {
+   "code": "SBH05",
+   "state": "SBH",
+   "name": "Kudat, Kota Marudu, Pitas, Pulau Banggi",
+   "lat": 6.88,
+   "lng": 116.84
+  },
+  {
+   "code": "SBH06",
+   "state": "SBH",
+   "name": "Gunung Kinabalu",
+   "lat": 6.08,
+   "lng": 116.56
+  },
+  {
+   "code": "SBH07",
+   "state": "SBH",
+   "name": "Kota Kinabalu, Ranau, Kota Belud, Tuaran, Penampang, Papar, Putatan",
+   "lat": 5.98,
+   "lng": 116.07
+  },
+  {
+   "code": "SBH08",
+   "state": "SBH",
+   "name": "Pensiangan, Keningau, Tambunan, Nabawan",
+   "lat": 5.34,
+   "lng": 116.16
+  },
+  {
+   "code": "SBH09",
+   "state": "SBH",
+   "name": "Beaufort, Kuala Penyu, Sipitang, Tenom, Long Pasia, Membakut, Weston",
+   "lat": 5.35,
+   "lng": 115.75
+  },
+  {
+   "code": "SWK01",
+   "state": "SWK",
+   "name": "Limbang, Lawas, Sundar, Trusan",
+   "lat": 4.75,
+   "lng": 115.01
+  },
+  {
+   "code": "SWK02",
+   "state": "SWK",
+   "name": "Miri, Niah, Bekenu, Sibuti, Marudi",
+   "lat": 4.4,
+   "lng": 113.99
+  },
+  {
+   "code": "SWK03",
+   "state": "SWK",
+   "name": "Pandan, Belaga, Suai, Tatau, Sebauh, Bintulu",
+   "lat": 3.17,
+   "lng": 113.04
+  },
+  {
+   "code": "SWK04",
+   "state": "SWK",
+   "name": "Sibu, Mukah, Dalat, Song, Igan, Oya, Balingian, Kanowit, Kapit",
+   "lat": 2.29,
+   "lng": 111.83
+  },
+  {
+   "code": "SWK05",
+   "state": "SWK",
+   "name": "Sarikei, Matu, Julau, Rajang, Daro, Bintangor, Belawai",
+   "lat": 2.13,
+   "lng": 111.52
+  },
+  {
+   "code": "SWK06",
+   "state": "SWK",
+   "name": "Lubok Antu, Sri Aman, Roban, Debak, Kabong, Lingga, Engkelili, Betong, Spaoh, Pusa, Saratok",
+   "lat": 1.24,
+   "lng": 111.46
+  },
+  {
+   "code": "SWK07",
+   "state": "SWK",
+   "name": "Serian, Simunjan, Samarahan, Sebuyau, Meludam",
+   "lat": 1.17,
+   "lng": 110.57
+  },
+  {
+   "code": "SWK08",
+   "state": "SWK",
+   "name": "Kuching, Bau, Lundu, Sematan",
+   "lat": 1.55,
+   "lng": 110.35
+  },
+  {
+   "code": "SWK09",
+   "state": "SWK",
+   "name": "Zon Khas (Kampung Patarikan)",
+   "lat": 1.62,
+   "lng": 109.87
+  },
+  {
+   "code": "SGR01",
+   "state": "SGR",
+   "name": "Gombak, Petaling, Sepang, Hulu Langat, Hulu Selangor, Shah Alam",
+   "lat": 3.07,
+   "lng": 101.52
+  },
+  {
+   "code": "SGR02",
+   "state": "SGR",
+   "name": "Kuala Selangor, Sabak Bernam",
+   "lat": 3.34,
+   "lng": 101.25
+  },
+  {
+   "code": "SGR03",
+   "state": "SGR",
+   "name": "Klang, Kuala Langat",
+   "lat": 3.04,
+   "lng": 101.45
+  },
+  {
+   "code": "TRG01",
+   "state": "TRG",
+   "name": "Kuala Terengganu, Marang, Kuala Nerus",
+   "lat": 5.33,
+   "lng": 103.14
+  },
+  {
+   "code": "TRG02",
+   "state": "TRG",
+   "name": "Besut, Setiu",
+   "lat": 5.74,
+   "lng": 102.49
+  },
+  {
+   "code": "TRG03",
+   "state": "TRG",
+   "name": "Hulu Terengganu",
+   "lat": 5.07,
+   "lng": 103.01
+  },
+  {
+   "code": "TRG04",
+   "state": "TRG",
+   "name": "Dungun, Kemaman",
+   "lat": 4.76,
+   "lng": 103.42
+  },
+  {
+   "code": "WLY01",
+   "state": "KUL",
+   "name": "Kuala Lumpur, Putrajaya",
+   "lat": 3.14,
+   "lng": 101.69
+  },
+  {
+   "code": "WLY02",
+   "state": "LBN",
+   "name": "Labuan",
+   "lat": 5.28,
+   "lng": 115.24
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "schema": 1,
+ "updated": "2026-11-23",
+ "files": {
+  "holidays/2026.json": {
+   "v": 1,
+   "sha256": "f246b78857885ff0dd03fc8def7810be0b948fc75ae5ecbecf10ab7252446702"
+  },
+  "holidays/2027.json": {
+   "v": 1,
+   "sha256": "5f7e1bb4f42cf6a23c6b337e3fa6bafb21c85e4694f68a94b7cc5cc24b03208b"
+  },
+  "observances.json": {
+   "v": 1,
+   "sha256": "efedccd73562106cb101a3dd501f2b950e27c8d22a6d798b1f86520af9835a37"
+  },
+  "payday/2026.json": {
+   "v": 1,
+   "sha256": "4e36fd55be6381016611cd5441ca35e6a0246101c6ee451eda323bd1a8f008f2"
+  },
+  "payday/2027.json": {
+   "v": 1,
+   "sha256": "7fc3174412141651c620547e505ee722c32d313db2970366b405963f8e313d2f"
+  },
+  "school/2027.json": {
+   "v": 1,
+   "sha256": "398681c437c5ab87d43d1bc84628ae4d05f0866cbaf044de161a7146760e63d3"
+  },
+  "states.json": {
+   "v": 1,
+   "sha256": "d2a306bb335133412d834a739ac3efa9a530e45611f17d5f156f79e940469aed"
+  },
+  "zones.json": {
+   "v": 1,
+   "sha256": "f48d9184e6b8cf4ae328e29499c79f875c187070928646c85a7a3a5ba13f8e88"
+  }
+ }
+}

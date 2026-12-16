@@ -1,0 +1,15 @@
+{
+  "fixed": [
+    {"md": "02-14", "name_ms": "Hari Kekasih", "name_en": "Valentine's Day"},
+    {"md": "05-16", "name_ms": "Hari Guru", "name_en": "Teachers' Day"},
+    {"md": "07-31", "name_ms": "Hari Pahlawan", "name_en": "Warriors' Day"},
+    {"md": "08-25", "name_ms": "Hari Wanita", "name_en": "Women's Day"}
+  ],
+  "nthWeekday": [
+    {"month": 5, "weekday": 7, "n": 2, "name_ms": "Hari Ibu", "name_en": "Mother's Day"},
+    {"month": 6, "weekday": 7, "n": 3, "name_ms": "Hari Bapa", "name_en": "Father's Day"}
+  ],
+  "lunar": [
+    {"month": 1, "day": 15, "name_ms": "Chap Goh Mei", "name_en": "Chap Goh Mei"}
+  ]
+}

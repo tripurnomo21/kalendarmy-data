@@ -1,0 +1,51 @@
+date,name_ms,name_en,type,states,except,tentative
+2027-01-01,Tahun Baharu,New Year's Day,state,KUL;LBN;PJY;MLK;NSN;PHG;PRK;PNG;SBH;SWK;SGR,,
+2027-01-06,Israk dan Mikraj,Isra' and Mi'raj,state,KDH;NSN;PLS;TRG,,
+2027-01-14,Hari Keputeraan Yang di-Pertuan Besar Negeri Sembilan,Birthday of the Yang di-Pertuan Besar of Negeri Sembilan,state,NSN,,
+2027-01-22,Hari Thaipusam,Thaipusam,state,SGR;KUL;PJY;JHR;NSN;PRK;PNG,,
+2027-02-01,Hari Wilayah Persekutuan,Federal Territory Day,state,KUL;LBN;PJY,,
+2027-02-06,Tahun Baharu Cina,Chinese New Year,federal,,,
+2027-02-07,Tahun Baharu Cina (Hari Kedua),Chinese New Year (Second Day),federal,,,
+2027-02-08,Awal Ramadan,Beginning of Ramadan,state,JHR;KDH,,1
+2027-02-20,Hari Pengisytiharan Tarikh Kemerdekaan,Independence Declaration Day,state,MLK,,
+2027-02-24,Hari Nuzul Al-Quran,Nuzul Al-Quran,state,SGR;KUL;LBN;PJY;KTN;PHG;PRK;PLS;PNG;TRG,,1
+2027-03-04,Hari Ulang Tahun Pertabalan Sultan Terengganu,Anniversary of the Installation of the Sultan of Terengganu,state,TRG,,
+2027-03-10,Hari Raya Aidilfitri,Hari Raya Aidilfitri,federal,,,1
+2027-03-11,Hari Raya Aidilfitri (Hari Kedua),Hari Raya Aidilfitri (Second Day),federal,,,1
+2027-03-12,Hari Raya Aidilfitri (Hari Ketiga),Hari Raya Aidilfitri (Third Day),state,MLK,,1
+2027-03-23,Hari Keputeraan Sultan Johor,Birthday of the Sultan of Johor,state,JHR,,
+2027-03-26,Good Friday,Good Friday,state,SBH;SWK,,
+2027-03-30,Hari Jadi Yang di-Pertua Negeri Sabah,Birthday of the Governor of Sabah,state,SBH,,
+2027-04-26,Hari Keputeraan Sultan Terengganu,Birthday of the Sultan of Terengganu,state,TRG,,
+2027-05-01,Hari Pekerja,Labour Day,federal,,,
+2027-05-16,Hari Arafah,Arafah Day,state,KTN;TRG,,1
+2027-05-17,Hari Raya Qurban,Hari Raya Haji,federal,,,1
+2027-05-17,Hari Ulang Tahun Keputeraan Raja Perlis,Birthday of the Raja of Perlis,state,PLS,,
+2027-05-18,Hari Raya Qurban (Hari Kedua),Hari Raya Haji (Second Day),state,KDH;PLS;KTN;TRG,,1
+2027-05-20,Hari Wesak,Wesak Day,federal,,,
+2027-05-22,Hari Hol Almarhum Sultan Haji Ahmad Shah,Hol of the late Sultan Haji Ahmad Shah,state,PHG,,
+2027-05-30,Pesta Kaamatan,Harvest Festival,state,SBH;LBN,,
+2027-05-31,Pesta Kaamatan (Hari Kedua),Harvest Festival (Second Day),state,SBH;LBN,,
+2027-06-01,Perayaan Hari Gawai Dayak,Gawai Dayak,state,SWK,,
+2027-06-02,Perayaan Hari Gawai Dayak (Hari Kedua),Gawai Dayak (Second Day),state,SWK,,
+2027-06-06,Awal Muharram,Awal Muharram,federal,,,1
+2027-06-07,Hari Keputeraan Rasmi Seri Paduka Baginda Yang di-Pertuan Agong,Official Birthday of the Yang di-Pertuan Agong,federal,,,
+2027-06-20,Hari Keputeraan Sultan Kedah,Birthday of the Sultan of Kedah,state,KDH,,
+2027-07-07,Hari Ulang Tahun Perisytiharan Tapak Warisan Dunia,George Town World Heritage Day,state,PNG,,
+2027-07-10,Hari Jadi Yang di-Pertua Negeri Pulau Pinang,Birthday of the Governor of Penang,state,PNG,,
+2027-07-11,Hari Hol Almarhum Sultan Iskandar,Hol of the late Sultan Iskandar,state,JHR,,
+2027-07-22,Hari Kemerdekaan Sarawak,Sarawak Independence Day,state,SWK,,
+2027-07-30,Hari Keputeraan Sultan Pahang,Birthday of the Sultan of Pahang,state,PHG,,
+2027-08-15,Maulidur Rasul,Prophet Muhammad's Birthday,federal,,,1
+2027-08-24,Hari Jadi Yang di-Pertua Negeri Melaka,Birthday of the Governor of Melaka,state,MLK,,
+2027-08-31,Hari Kebangsaan,National Day,federal,,,
+2027-09-16,Hari Malaysia,Malaysia Day,federal,,,
+2027-09-29,Hari Keputeraan Sultan Kelantan,Birthday of the Sultan of Kelantan,state,KTN,,
+2027-09-30,Hari Keputeraan Sultan Kelantan (Hari Kedua),Birthday of the Sultan of Kelantan (Second Day),state,KTN,,
+2027-10-09,Hari Jadi Yang di-Pertua Negeri Sarawak,Birthday of the Governor of Sarawak,state,SWK,,
+2027-10-28,Hari Deepavali,Deepavali,federal,,SWK,1
+2027-11-05,Hari Keputeraan Sultan Perak,Birthday of the Sultan of Perak,state,PRK,,
+2027-12-11,Hari Keputeraan Sultan Selangor,Birthday of the Sultan of Selangor,state,SGR,,
+2027-12-24,Hari Krismas (Malam),Christmas Eve,state,SBH,,
+2027-12-25,Hari Krismas,Christmas Day,federal,,,
+2027-12-26,Israk dan Mikraj,Isra' and Mi'raj,state,KDH;NSN;PLS;TRG,,1

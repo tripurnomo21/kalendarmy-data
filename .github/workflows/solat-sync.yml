@@ -1,0 +1,54 @@
+name: Sync waktu solat
+
+# Ambil waktu solat tahun semasa + tahun depan untuk semua zon,
+# setiap hari Isnin dan apabila dijalankan manual.
+on:
+  schedule:
+    - cron: "17 19 * * 0"   # Isnin 03:17 waktu Malaysia
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "Tahun (kosong = tahun semasa & depan)"
+        required: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch
+        run: |
+          if [ -n "${{ github.event.inputs.year }}" ]; then
+            python3 scripts/fetch_solat.py "${{ github.event.inputs.year }}"
+          else
+            Y=$(TZ=Asia/Kuala_Lumpur date +%Y)
+            python3 scripts/fetch_solat.py "$Y"
+            python3 scripts/fetch_solat.py "$((Y+1))" || true
+          fi
+      - name: Build & validate
+        run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+      - name: Commit
+        run: |
+          git config user.name "kalendarmy-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add public
+          if ! git diff --cached --quiet; then
+            git commit -m "solat: kemas kini waktu solat"
+            git push
+          fi
+      # Push oleh GITHUB_TOKEN tidak mencetuskan workflow lain, jadi panggil deploy terus.
+      - name: Trigger deploy
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh workflow run deploy.yml --ref main

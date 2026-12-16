@@ -1,0 +1,11 @@
+group,kind,name_ms,name_en,start,end
+A,session,Sesi persekolahan,School session,2027-01-04,2027-12-02
+B,session,Sesi persekolahan,School session,2027-01-04,2027-12-03
+A,term,Cuti Penggal 1,Term 1 Break,2027-03-05,2027-03-13
+A,term,Cuti Pertengahan Tahun,Mid-Year Break,2027-05-21,2027-06-05
+A,term,Cuti Penggal 2,Term 2 Break,2027-08-27,2027-09-04
+A,term,Cuti Akhir Persekolahan,Year-End Break,2027-12-03,2027-12-31
+B,term,Cuti Penggal 1,Term 1 Break,2027-03-06,2027-03-14
+B,term,Cuti Pertengahan Tahun,Mid-Year Break,2027-05-22,2027-06-06
+B,term,Cuti Penggal 2,Term 2 Break,2027-08-28,2027-09-05
+B,term,Cuti Akhir Persekolahan,Year-End Break,2027-12-04,2027-12-31

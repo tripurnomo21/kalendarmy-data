@@ -1,0 +1,50 @@
+{
+ "year": 2026,
+ "source": "Jadual Hari Kelepasan Am Persekutuan dan Negeri, Bahagian Kabinet JPM (https://www.kabinet.gov.my/hari-kelepasan-am/)",
+ "holidays": [
+  {
+   "date": "2026-09-01",
+   "name_ms": "Cuti Peristiwa Juara SUKMA 2026",
+   "name_en": "SUKMA 2026 Champions Holiday",
+   "type": "special",
+   "states": [
+    "SGR"
+   ],
+   "added": "2026-08-24"
+  },
+  {
+   "date": "2026-10-25",
+   "name_ms": "Cuti Peristiwa Jubli Perak Sultan Selangor",
+   "name_en": "Sultan of Selangor Silver Jubilee Holiday",
+   "type": "special",
+   "states": [
+    "SGR"
+   ],
+   "added": "2026-09-11"
+  },
+  {
+   "date": "2026-11-08",
+   "name_ms": "Hari Deepavali",
+   "name_en": "Deepavali",
+   "type": "federal",
+   "except": [
+    "SWK"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "name_ms": "Hari Keputeraan Sultan Selangor",
+   "name_en": "Birthday of the Sultan of Selangor",
+   "type": "state",
+   "states": [
+    "SGR"
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "name_ms": "Hari Krismas",
+   "name_en": "Christmas Day",
+   "type": "federal"
+  }
+ ]
+}

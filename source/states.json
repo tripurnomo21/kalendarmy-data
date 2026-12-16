@@ -1,0 +1,180 @@
+{
+ "states": [
+  {
+   "code": "JHR",
+   "name": "Johor",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "JHR02"
+  },
+  {
+   "code": "KDH",
+   "name": "Kedah",
+   "weekend": [
+    5,
+    6
+   ],
+   "restDay": 5,
+   "schoolGroup": "A",
+   "defaultZone": "KDH01"
+  },
+  {
+   "code": "KTN",
+   "name": "Kelantan",
+   "weekend": [
+    5,
+    6
+   ],
+   "restDay": 5,
+   "schoolGroup": "A",
+   "defaultZone": "KTN01"
+  },
+  {
+   "code": "MLK",
+   "name": "Melaka",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "MLK01"
+  },
+  {
+   "code": "NSN",
+   "name": "Negeri Sembilan",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "NGS03"
+  },
+  {
+   "code": "PHG",
+   "name": "Pahang",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "PHG02"
+  },
+  {
+   "code": "PRK",
+   "name": "Perak",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "PRK02"
+  },
+  {
+   "code": "PLS",
+   "name": "Perlis",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "PLS01"
+  },
+  {
+   "code": "PNG",
+   "name": "Pulau Pinang",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "PNG01"
+  },
+  {
+   "code": "SBH",
+   "name": "Sabah",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "SBH07"
+  },
+  {
+   "code": "SWK",
+   "name": "Sarawak",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "SWK08"
+  },
+  {
+   "code": "SGR",
+   "name": "Selangor",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "SGR01"
+  },
+  {
+   "code": "TRG",
+   "name": "Terengganu",
+   "weekend": [
+    5,
+    6
+   ],
+   "restDay": 5,
+   "schoolGroup": "A",
+   "defaultZone": "TRG01"
+  },
+  {
+   "code": "KUL",
+   "name": "WP Kuala Lumpur",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "WLY01"
+  },
+  {
+   "code": "LBN",
+   "name": "WP Labuan",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "WLY02"
+  },
+  {
+   "code": "PJY",
+   "name": "WP Putrajaya",
+   "weekend": [
+    6,
+    7
+   ],
+   "restDay": 7,
+   "schoolGroup": "B",
+   "defaultZone": "WLY01"
+  }
+ ]
+}
