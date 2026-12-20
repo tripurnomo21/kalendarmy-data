@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-20",
  "files": {
   "holidays/2026.json": {
    "v": 2,
@@ -37,6 +37,16 @@
   "zones.json": {
    "v": 1,
    "sha256": "f48d9184e6b8cf4ae328e29499c79f875c187070928646c85a7a3a5ba13f8e88"
+  },
+  "solat/2026": {
+   "v": 1,
+   "sha256": "5fe96833d3f9d573435510f02f2f070d7154611849326c2fe65b4eaa12d04df0",
+   "zones": 60
+  },
+  "solat/2027": {
+   "v": 1,
+   "sha256": "8eeb7d7878f36cdb3525895f7469f573670a8ea1fae827480c5adc524871aa42",
+   "zones": 48
   }
  }
 }
